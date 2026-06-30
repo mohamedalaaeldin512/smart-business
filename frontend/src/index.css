@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { font-family: 'Tajawal', sans-serif; }
+
+@layer components {
+  .btn-gold {
+    @apply bg-gradient-to-l from-gold to-gold-dark text-ink font-bold px-6 py-3 rounded-xl
+           shadow-lg hover:shadow-gold/40 hover:scale-[1.02] transition-all duration-200;
+  }
+  .btn-outline {
+    @apply border-2 border-gold text-gold font-bold px-6 py-3 rounded-xl
+           hover:bg-gold hover:text-ink transition-all duration-200;
+  }
+  .input-field {
+    @apply w-full bg-white border border-gray-300 focus:border-gold focus:ring-1 focus:ring-gold
+           rounded-lg px-4 py-3 outline-none transition-colors text-ink placeholder:text-gray-400;
+  }
+  .input-field.dark {
+    @apply bg-[#1a1a1a] border-gray-700 text-white;
+  }
+  .card {
+    @apply bg-white rounded-2xl shadow-md border border-gray-100 p-6;
+  }
+  .section-title {
+    @apply text-xl font-bold text-ink border-b-2 border-gold pb-2 mb-4 inline-block;
+  }
+}
+
+.dark body, .dark { background-color: #111111; color: #fff; }
